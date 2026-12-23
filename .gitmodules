@@ -214,3 +214,57 @@
 	path = mods/dungeonsplus
 	url = https://github.com/asuna-mt/dungeonsplus
 	branch = asuna
+[submodule "mods/mana"]
+	path = mods/mana
+	url = https://codeberg.org/Wuzzy/minetest_mana.git
+[submodule "mods/techage"]
+	path = mods/techage
+	url = https://github.com/joe7575/techage.git
+[submodule "mods/ta4_jetpack"]
+	path = mods/ta4_jetpack
+	url = https://github.com/joe7575/ta4_jetpack.git
+[submodule "mods/ta4_paraglider"]
+	path = mods/ta4_paraglider
+	url = https://github.com/joe7575/ta4_paraglider.git
+[submodule "mods/tubelib2"]
+	path = mods/tubelib2
+	url = https://github.com/joe7575/tubelib2.git
+[submodule "mods/networks"]
+	path = mods/networks
+	url = https://github.com/joe7575/networks.git
+[submodule "mods/minecart"]
+	path = mods/minecart
+	url = https://github.com/joe7575/minecart.git
+[submodule "mods/safer_lua"]
+	path = mods/safer_lua
+	url = https://github.com/joe7575/safer_lua.git
+[submodule "mods/doclib"]
+	path = mods/doclib
+	url = https://github.com/joe7575/doclib.git
+[submodule "mods/basic_materials"]
+	path = mods/basic_materials
+	url = https://github.com/mt-mods/basic_materials.git
+[submodule "mods/lcdlib"]
+	path = mods/lcdlib
+	url = https://github.com/joe7575/lcdlib.git
+[submodule "mods/xcompat"]
+	path = mods/xcompat
+	url = https://github.com/mt-mods/xcompat.git
+[submodule "mods/towercrane"]
+	path = mods/towercrane
+	url = https://github.com/minetest-mods/towercrane.git
+[submodule "mods/nanobasic"]
+	path = mods/nanobasic
+	url = https://github.com/joe7575/nanobasic-mod.git
+[submodule "mods/signs_bot"]
+	path = mods/signs_bot
+	url = https://github.com/joe7575/signs_bot.git
+[submodule "mods/hyperloop"]
+	path = mods/hyperloop
+	url = https://github.com/joe7575/Minetest-Hyperloop.git
+[submodule "mods/compost"]
+	path = mods/compost
+	url = https://github.com/joe7575/compost.git
+[submodule "mods/stairway"]
+	path = mods/stairway
+	url = https://github.com/joe7575/techpack_stairway.git
