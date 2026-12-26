@@ -286,3 +286,15 @@
 [submodule "mods/bweapons_modpack"]
 	path = mods/bweapons_modpack
 	url = https://github.com/caribooLuantiMods/bweapons_modpack.git
+[submodule "mods/nssm"]
+	path = mods/nssm
+	url = https://codeberg.org/tenplus1/nssm.git
+[submodule "mods/nssb"]
+	path = mods/nssb
+	url = https://codeberg.org/tenplus1/nssb.git
+[submodule "mods/nssm_extra"]
+	path = mods/nssm_extra
+	url = https://codeberg.org/tenplus1/nssm_extra.git
+[submodule "mods/mobs_redo"]
+	path = mods/mobs_redo
+	url = https://codeberg.org/tenplus1/mobs_redo.git
