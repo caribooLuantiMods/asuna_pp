@@ -280,3 +280,9 @@
 [submodule "mods/protector"]
 	path = mods/protector
 	url = https://codeberg.org/tenplus1/protector.git
+[submodule "mods/magic_materials"]
+	path = mods/magic_materials
+	url = https://github.com/caribooLuantiMods/magic_materials.git
+[submodule "mods/bweapons_modpack"]
+	path = mods/bweapons_modpack
+	url = https://github.com/caribooLuantiMods/bweapons_modpack.git
