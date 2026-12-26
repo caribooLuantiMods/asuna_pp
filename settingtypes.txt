@@ -92,6 +92,10 @@ asuna.content.stratosphere.astralcraft (Enable Astralcraft?) bool true
 #    cloud-related items.
 asuna.content.stratosphere.cloudcraft (Enable Cloudcraft?) bool true
 
+[Inventory: i3]
+# Enables Terraria-like progressive mode in i3, showing only recipes craftable from items you have previously obtained in your inventory.
+i3_progressive_mode (Progressive inventory mode) bool false
+
 [General Settings]
 
 #    The amount of decorative particles to show. These particles are only a

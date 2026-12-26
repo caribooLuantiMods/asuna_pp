@@ -268,3 +268,15 @@
 [submodule "mods/stairway"]
 	path = mods/stairway
 	url = https://github.com/joe7575/techpack_stairway.git
+[submodule "mods/i3"]
+	path = mods/i3
+	url = https://github.com/mt-historical/i3.git
+[submodule "mods/toolranks"]
+	path = mods/toolranks
+	url = https://github.com/caribooLuantiMods/toolranks_fork.git
+[submodule "mods/anvil"]
+	path = mods/anvil
+	url = https://github.com/minetest-mods/anvil.git
+[submodule "mods/protector"]
+	path = mods/protector
+	url = https://codeberg.org/tenplus1/protector.git

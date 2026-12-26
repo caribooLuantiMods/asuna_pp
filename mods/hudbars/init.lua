@@ -1,4 +1,7 @@
 hb = {
+    hudbars_count = 0,
+    hudtables = {},
+    settings = {},
     register_hudbar = function() end,
     init_hudbar = function() end,
     change_hudbar = function() end,
