@@ -6,6 +6,12 @@ if minetest.get_modpath("toolranks") and toolranks and toolranks.add_tool and to
     toolranks.ignore_tool("ethereal:sword_crystal")
     toolranks.ignore_tool("ethereal:shovel_crystal")
     toolranks.ignore_tool("ethereal:axe_crystal")
+
+    toolranks.ignore_tool("magic_materials:axe_arcanite")
+    toolranks.ignore_tool("magic_materials:hoe_arcanite")
+    toolranks.ignore_tool("magic_materials:pick_arcanite")
+    toolranks.ignore_tool("magic_materials:shovel_arcanite")
+    toolranks.ignore_tool("magic_materials:sword_arcanite")
 end
 
 -- make rechargeable bweapons tools unrepairable
